@@ -11,11 +11,12 @@ import subprocess
 
 
 POLICIES = ['device/lineage/sepolicy', 'device/qcom/sepolicy-legacy', 'system/sepolicy']
-METADATA_PROJECTS = POLICIES + ['hardware/qcom-caf/apq8084/media', 'hardware/qcom-caf/apq8084/display', 'packages/apps/Settings']
+METADATA_PROJECTS = POLICIES + ['hardware/qcom-caf/apq8084/media', 'hardware/qcom-caf/apq8084/display',
+                               'packages/apps/Settings', 'frameworks/opt/net/wifi']
 PROJECTS = ['hardware/qcom-caf/apq8084/media', 'hardware/qcom-caf/apq8084/display',
             'device/motorola/quark', 'kernel/motorola/apq8084', 'vendor/motorola',
             'device/qcom/sepolicy-legacy', 'system/sepolicy', 'device/lineage/sepolicy',
-            'packages/apps/Settings', 'vendor/quark_patches']
+            'packages/apps/Settings', 'frameworks/opt/net/wifi', 'vendor/quark_patches']
 
 
 def git(repo, *args):
