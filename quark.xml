@@ -33,8 +33,7 @@
     <remove-project name="LineageOS/android_device_lineage_sepolicy" path="device/lineage/sepolicy" optional="true" />
     <project name="LineageOS/android_device_lineage_sepolicy" path="device/lineage/sepolicy" remote="github" revision="02f04d2b0a57f1c7435dc9f2ce8fac2640b38782" upstream="refs/heads/lineage-18.1" />
 
-    <remove-project name="LineageOS/android_frameworks_opt_net_wifi" path="frameworks/opt/net/wifi" />
-    <project name="lucasgsq/android_frameworks_opt_net_wifi" path="frameworks/opt/net/wifi" remote="github" revision="A11+KSU" groups="pdk" />
+    <extend-project name="LineageOS/android_frameworks_opt_net_wifi" path="frameworks/opt/net/wifi" revision="18e932aec8672fef4f9fbeb6bb0d19ae20558898" upstream="refs/heads/lineage-18.1" />
 
-    <project name="lucasgsq/quark_patches" path="vendor/quark_patches" remote="github" revision="2f7d5aa21e593d0aaaa4a14807384b6d1f217acb" upstream="refs/heads/A11+" />
+    <project name="lucasgsq/quark_patches" path="vendor/quark_patches" remote="github" revision="37f5620645451755b95c4e481ed36ff52d7c039f" upstream="refs/heads/A11+" />
 </manifest>
