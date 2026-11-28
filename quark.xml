@@ -4,9 +4,9 @@
     <!-- Experimental LineageOS 19.1 manifest. Upstream no longer declares
          APQ8084 projects, so add them instead of removing absent projects. -->
 
-    <!-- Owned copies include the pinned Quark media/display backports. -->
-    <project path="hardware/qcom-caf/apq8084/media" name="lucasgsq/android_hardware_qcom_media" remote="github" revision="A12+" groups="qcom,pdk-qcom" />
-    <project path="hardware/qcom-caf/apq8084/display" name="lucasgsq/android_hardware_qcom_display" remote="github" revision="A12+" groups="pdk-qcom,qcom,qcom_display" />
+    <!-- LineageOS bases for the Quark patch series. -->
+    <project path="hardware/qcom-caf/apq8084/media" name="LineageOS/android_hardware_qcom_media" remote="github" revision="09bc40392ee7b78f385093765146758c7472b546" upstream="refs/heads/lineage-18.1-caf-apq8084" groups="qcom,pdk-qcom" />
+    <project path="hardware/qcom-caf/apq8084/display" name="LineageOS/android_hardware_qcom_display" remote="github" revision="26a54aa24bda9626ff5b21d6023f0032296b34d5" upstream="refs/heads/lineage-18.1-caf-apq8084" groups="pdk-qcom,qcom,qcom_display" />
 
     <!--Device Trees-->
     <project path="device/motorola/quark" name="lucasgsq/device_motorola_quark" remote="github" revision="A12+">
@@ -30,16 +30,17 @@
 	<project name="LineageOS/android_hardware_sony_timekeep" path="hardware/sony/timekeep" remote="github" revision="lineage-19.1" />
     
 
-    <!-- Matching SELinux forks: source corrections through validated stage 35. -->
+    <!-- LineageOS policy bases for the Quark patch series. -->
     <remove-project name="LineageOS/android_device_qcom_sepolicy" path="device/qcom/sepolicy-legacy" optional="true" />
-    <project name="lucasgsq/android_device_qcom_sepolicy" path="device/qcom/sepolicy-legacy" remote="github" revision="A12+" groups="qcom,pdk-qcom" />
+    <project name="LineageOS/android_device_qcom_sepolicy" path="device/qcom/sepolicy-legacy" remote="github" revision="a3e5797421fa59c908a87b3b4bf307ab74f6ab38" upstream="refs/heads/lineage-18.1-legacy" groups="qcom,pdk-qcom" />
     <remove-project name="LineageOS/android_system_sepolicy" path="system/sepolicy" optional="true" />
-    <project name="lucasgsq/android_system_sepolicy" path="system/sepolicy" remote="github" revision="A12+" groups="pdk" />
+    <project name="LineageOS/android_system_sepolicy" path="system/sepolicy" remote="github" revision="3ad11c72adae8f5aaf231c18d49bfe673095f43d" upstream="refs/heads/lineage-19.1" groups="pdk" />
     <remove-project name="LineageOS/android_device_lineage_sepolicy" path="device/lineage/sepolicy" optional="true" />
-    <project name="lucasgsq/android_device_lineage_sepolicy" path="device/lineage/sepolicy" remote="github" revision="A12+" />
+    <project name="LineageOS/android_device_lineage_sepolicy" path="device/lineage/sepolicy" remote="github" revision="0ece4d9fd0fc05129d8120d26083edd6ad106ec7" upstream="refs/heads/lineage-19.1" />
 
     <!-- Settings fork adds the separately labelled audited backport reference. -->
     <remove-project name="LineageOS/android_packages_apps_Settings" path="packages/apps/Settings" optional="true" />
     <project name="lucasgsq/android_packages_apps_Settings" path="packages/apps/Settings" remote="github" revision="A12+" groups="pdk-fs" />
 
+    <project name="lucasgsq/quark_patches" path="vendor/quark_patches" remote="github" revision="2f7d5aa21e593d0aaaa4a14807384b6d1f217acb" upstream="refs/heads/A11+" />
 </manifest>

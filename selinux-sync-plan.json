@@ -226,8 +226,8 @@
     },
     {
       "path": "device/qcom/sepolicy-legacy",
-      "repository": "lucasgsq/android_device_qcom_sepolicy",
-      "commit": "c317246a54b1da657bc6bfaf4ab0a7c35e66292a",
+      "repository": "LineageOS/android_device_qcom_sepolicy",
+      "commit": "a3e5797421fa59c908a87b3b4bf307ab74f6ab38",
       "previous_commit": "a3e5797421fa59c908a87b3b4bf307ab74f6ab38",
       "files": {
         "common/app.te": {
@@ -442,8 +442,8 @@
     },
     {
       "path": "system/sepolicy",
-      "repository": "lucasgsq/android_system_sepolicy",
-      "commit": "00f77d6c75541d923d5658c68752652097c3fca6",
+      "repository": "LineageOS/android_system_sepolicy",
+      "commit": "3ad11c72adae8f5aaf231c18d49bfe673095f43d",
       "previous_commit": "3ad11c72adae8f5aaf231c18d49bfe673095f43d",
       "files": {
         "prebuilts/api/32.0/public/attributes": {
@@ -482,8 +482,8 @@
     },
     {
       "path": "device/lineage/sepolicy",
-      "repository": "lucasgsq/android_device_lineage_sepolicy",
-      "commit": "1b6adf247908659ecec0ffcdec6e7c4470376c0d",
+      "repository": "LineageOS/android_device_lineage_sepolicy",
+      "commit": "0ece4d9fd0fc05129d8120d26083edd6ad106ec7",
       "previous_commit": "0ece4d9fd0fc05129d8120d26083edd6ad106ec7",
       "files": {
         "legacy-common/public/legacy-camera-hal1/mediaserver.te": {

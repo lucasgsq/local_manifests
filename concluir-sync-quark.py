@@ -15,7 +15,7 @@ METADATA_PROJECTS = POLICIES + ['hardware/qcom-caf/apq8084/media', 'hardware/qco
 PROJECTS = ['hardware/qcom-caf/apq8084/media', 'hardware/qcom-caf/apq8084/display',
             'device/motorola/quark', 'kernel/motorola/apq8084', 'vendor/motorola',
             'device/qcom/sepolicy-legacy', 'system/sepolicy', 'device/lineage/sepolicy',
-            'packages/apps/Settings']
+            'packages/apps/Settings', 'vendor/quark_patches']
 
 
 def git(repo, *args):

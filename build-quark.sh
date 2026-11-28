@@ -15,6 +15,7 @@ export QUARK_SECURITY_BACKPORT_OVERLAY="device/motorola/quark/overlay-security-g
 python3 "$script_dir/check-security-backports.py" \
     --root "$(pwd -P)" --config "$script_dir/security-backport-check.json" \
     --variant "$variant" --out "$OUT_DIR"
+bash vendor/quark_patches/setup-a12.sh
 source build/envsetup.sh
 lunch "lineage_quark-$variant"
 sdk="$(get_build_var PLATFORM_SDK_VERSION)"

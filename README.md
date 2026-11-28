@@ -7,7 +7,6 @@ Branch experimental para Android 12L / LineageOS 19.1, API 32. Mantem os commits
 - `A11+KSU`: padrao Android 11.
 - `A12+`: bring-up Android 12.
 
-Os repositorios proprios selecionados por este manifesto usam o mesmo nome de branch, incluindo media/display. Nesses dois repositorios a consolidacao apenas cria referencias ao mesmo codigo legado anteriormente selecionado; nao adiciona patches de compatibilidade Android 12. Os branches antigos A11/A11+ foram substituidos.
 
 ## Atualizar uma arvore existente
 
@@ -36,7 +35,6 @@ O build seleciona o OUT_DIR absoluto da arvore e registra as revisoes utilizadas
 - [Origem e commits preservados de media/display](SOURCE_PROVENANCE.md).
 - [Kernel Adiutor como aplicativo opcional](OPTIONAL_APPS.md).
 
-`patches.sh`/`patches.py` continuam disponiveis para os commits legados de media/display; o plano busca os branches atuais dos repositorios proprios. Os commits ja estao incluidos nos projetos selecionados pelo manifesto.
 
 Negativas de camera_prop, DAC termico e restricoes do AIDA64 continuam em investigacao. Normalizacao da temperatura nao comprova que todos os caminhos termicos estejam validados.
 
@@ -55,3 +53,10 @@ Se instalador e prepare-sync.py ja terminaram, nao os refaca por causa desse err
 | eng | out-eng |
 
 O script transforma a pasta em caminho absoluto dentro da arvore Android atual. QUARK_OUT_DIR continua permitindo escolher outra saida explicitamente. Pastas existentes, incluindo out e out-user-policy, nao sao movidas nem removidas. Para a primeira build na nova pasta, o compilador precisara gerar seus intermediarios.
+
+## Patches do Quark
+
+O manifesto sincroniza as bases fixadas do LineageOS e os patches de vendor/quark_patches.
+O build oficial deste manifesto aplica os patches antes do lunch com bash .repo/local_manifests/build-quark.sh.
+Para compilar manualmente, execute bash vendor/quark_patches/setup-a12.sh antes de carregar build/envsetup.sh.
+Os scripts patches.sh e patches.py anteriores pertencem ao fluxo legado.
