@@ -35,7 +35,5 @@
 
     <extend-project name="LineageOS/android_frameworks_opt_net_wifi" path="frameworks/opt/net/wifi" revision="18e932aec8672fef4f9fbeb6bb0d19ae20558898" upstream="refs/heads/lineage-18.1" />
 
-    <extend-project name="LineageOS/android_hardware_lineage_interfaces" path="hardware/lineage/interfaces" revision="cfcb4c8a978a8627a5d6913089d9bb92d7356877" upstream="refs/heads/lineage-18.1" />
-
-    <project name="lucasgsq/quark_patches" path="vendor/quark_patches" remote="github" revision="b122c9c0f25a7e1b20785c27d8f15f39d1602400" upstream="refs/heads/A11+" />
+    <project name="lucasgsq/quark_patches" path="vendor/quark_patches" remote="github" revision="121d26d4e555e3c46257e9f7613d9a9694a6e732" upstream="refs/heads/A11+" />
 </manifest>
