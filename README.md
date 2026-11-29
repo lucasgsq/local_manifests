@@ -56,10 +56,11 @@ O script transforma a pasta em caminho absoluto dentro da arvore Android atual. 
 
 ## Patches do Quark
 
-A aleatorização de MAC Wi-Fi por rede do Quark vem do kernel e do overlay
-vendor. O script de build aplica o patch do serviço Wi-Fi sobre a base
-LineageOS fixada neste manifesto. Antes de testar
-uma ROM com a integração, desative os módulos KernelSU de teste
+A aleatorização de MAC Wi-Fi por rede usa a reabertura de sessão do kernel,
+a HAL legada de Wi-Fi e o overlay vendor do Quark. O script de build aplica
+a correção de leitura do MAC de fábrica à HAL fixada neste manifesto. O
+serviço Wi-Fi usa a implementação upstream. Antes de testar uma ROM com a
+integração, desative os módulos KernelSU de teste `quark_wifi_hal_keep_up`,
 `quark_wifi_mac_test` e `quark_wifi_service_test`.
 
 O manifesto sincroniza as bases fixadas do LineageOS e os patches de vendor/quark_patches.
