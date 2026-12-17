@@ -34,6 +34,7 @@
     <project name="LineageOS/android_device_lineage_sepolicy" path="device/lineage/sepolicy" remote="github" revision="02f04d2b0a57f1c7435dc9f2ce8fac2640b38782" upstream="refs/heads/lineage-18.1" />
 
     <extend-project name="LineageOS/android_frameworks_opt_net_wifi" path="frameworks/opt/net/wifi" revision="18e932aec8672fef4f9fbeb6bb0d19ae20558898" upstream="refs/heads/lineage-18.1" />
+    <extend-project name="LineageOS/android_frameworks_base" path="frameworks/base" revision="d237a6cb5e162a6d945d2e09dbe6b2f0cdf0325d" upstream="refs/heads/lineage-18.1" />
 
     <!-- Android 11 bases for the Quark IMS integration. -->
     <extend-project name="LineageOS/android_hardware_ril" path="hardware/ril" revision="f9587934e6d3b6219ff1d5c0dd914ff65b916e6d" />
@@ -41,5 +42,5 @@
     <extend-project name="LineageOS/android_packages_services_Telephony" path="packages/services/Telephony" revision="4c675054ae5e03b6e71a0b86e26921e3d2efa700" />
     <extend-project name="platform/external/selinux" path="external/selinux" revision="0731e73364dec7a4859acbe03c6c1fa3a06bf10d" />
 
-    <project name="lucasgsq/quark_patches" path="vendor/quark_patches" remote="github" revision="769c6ca594d9dbd9502b9410af049e3023aa4279" upstream="refs/heads/A11+" />
+    <project name="lucasgsq/quark_patches" path="vendor/quark_patches" remote="github" revision="9fae1358ce784b64c3b99383e69c7b4cd9cfb622" upstream="refs/heads/A11+" />
 </manifest>

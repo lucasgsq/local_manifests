@@ -10,6 +10,7 @@ import xml.etree.ElementTree as ET
 
 URL = 'https://github.com/lucasgsq/local_manifests.git'
 PATHS = {
+    'frameworks/base',
     'frameworks/opt/net/wifi',
     'vendor/quark_patches',
     'hardware/qcom-caf/apq8084/media', 'hardware/qcom-caf/apq8084/display',
